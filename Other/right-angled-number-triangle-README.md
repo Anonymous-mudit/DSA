@@ -4,7 +4,7 @@
 
 - **Platform:** GeeksforGeeks
 - **Problem URL:** [View Problem](https://www.geeksforgeeks.org/problems/right-angled-number-triangle/1)
-- **Difficulty:** Unknown
+- **Difficulty:** easy
 - **Topic:** Other
 - **Programming Language:** C++
 - **Date Solved:** 2026-12-30
