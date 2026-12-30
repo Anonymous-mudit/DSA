@@ -21,4 +21,38 @@ Given an integer `n`, print a right-angled triangle pattern of height `n`. Each 
 n = 5
 Output:
 
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+Example 2
+
+Input:
+
+n = 3
+
+Output:
+
+1
+1 2
+1 2 3
+```
+## Approach Explanation
+
+1. Use an outer loop running from i = 1 to n to handle the number of rows.
+2. Inside the outer loop, use an inner loop running from j = 1 to i to print the numbers for the current row.
+3. In each iteration of the inner loop, print the current value of j followed by a space.
+4. After the inner loop finishes for a row, print a newline (\n or endl) to move to the next row.
+
+## Algorithm / Data Structure Used
+
+. Nested for loops (Iterative Pattern Printing)
+. No auxiliary data structures required
+
+## Complexity Analysis
+**Time Complexity: $O(n^2)$ — The outer loop runs n times, and the inner loop runs 1 + 2 + ... + n = n(n + 1)/2 times in total.**
+**Space Complexity: $O(1)$ — Only loop control variables are used; output is printed directly.**
+
+
 **Generated with SYNCLI — Solve. Sync. Organize.**
