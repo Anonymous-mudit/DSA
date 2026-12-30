@@ -1,4 +1,4 @@
-# right angled number triangle
+# Right Angled Number Triangle
 
 ## Quick Details
 
@@ -11,28 +11,16 @@
 
 ## Problem Overview
 
-Not provided. Add a short summary of the problem in your own words.
+The task is to print a right-angled triangle pattern using numbers.
+
+Given an integer `n`, print `n` rows. Each row starts from 1 and contains consecutive numbers up to the current row number.
+
+For example, the first row contains 1, the second row contains 1 2, and the pattern continues until the nth row.
 
 ## Examples
 
-No examples provided.
+**Example 1**
 
-## Approach Explanation
-
-Explain the step-by-step idea you used to solve this problem.
-
-## Algorithm / Data Structure Used
-
-Needs verification
-
-## Complexity Analysis
-
-- **Time Complexity:** Needs verification
-- **Space Complexity:** Needs verification
-
-## Important Learning Points
-
-- Add one or two key takeaways you learned while solving this problem.
-
----
-_Generated with SYNCLI — Solve. Sync. Organize._
+Input:
+```text
+n = 4
