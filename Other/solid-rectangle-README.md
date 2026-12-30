@@ -1,4 +1,4 @@
-# solid rectangle
+**# solid rectangle
 
 ## Quick Details
 
@@ -35,4 +35,4 @@ Needs verification
 - Add one or two key takeaways you learned while solving this problem.
 
 ---
-_Generated with SYNCLI — Solve. Sync. Organize._
+_Generated with SYNCLI — Solve. Sync. Organize._**
